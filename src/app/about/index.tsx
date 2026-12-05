@@ -1,6 +1,7 @@
 import { FieldGroup, Host, Text } from "@expo/ui";
 import { Image } from "expo-image";
-import { Link, Stack } from "expo-router";
+import { Stack } from "expo-router";
+import * as Webbrowser from "expo-web-browser";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useStyles } from "../../styles/styles";
 
@@ -14,14 +15,12 @@ export default function MediaInfoPage() {
         <FieldGroup>
           <FieldGroup.Section>
             <Text>Repository:</Text>
-            <Link
-              href={
-                "https://github.com/Creative-Media-Group/chaosplus-react-native"
-              }
-              style={styles.link}
+            <Text
+              onPress={() => { Webbrowser.openBrowserAsync("https://github.com/Creative-Media-Group/chaosplus-react-native") }}
+              textStyle={styles.link}
             >
               Chaos+
-            </Link>
+            </Text>
           </FieldGroup.Section>
         </FieldGroup>
       </Host>
