@@ -1,7 +1,7 @@
 import { NativeTabs } from "expo-router/native-tabs";
 import { DarkTheme, DefaultTheme, ThemeProvider } from "expo-router/react-navigation";
 import { useColorScheme } from "react-native";
-import { i18n } from "../utils/mylocalisation";
+import { i18n } from "../localisation/mylocalisation";
 
 export default function RootLayout() {
   let hometitle = i18n.t("home");

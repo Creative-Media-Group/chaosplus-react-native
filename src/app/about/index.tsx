@@ -25,7 +25,7 @@ export default function MediaInfoPage() {
           </FieldGroup.Section>
         </FieldGroup>
       </Host>
-    <Image />
+      <Image />
     </>
   )
 
