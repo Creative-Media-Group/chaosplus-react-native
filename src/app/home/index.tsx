@@ -3,7 +3,7 @@ import { Platform } from "expo";
 import { Image } from "expo-image";
 import { Stack, useTheme } from "expo-router";
 import { fetch } from "expo/fetch";
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import { PixelRatio } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useStyles } from '../../styles/styles';
@@ -39,7 +39,7 @@ export default function Index() {
             <Host style={{ flex: 1 }}>
                 <ScrollView>
                     {conferences.map((conference) => (
-                        <>
+                        <Fragment key={conference.acronym}>
                             <Text
                                 textStyle={mystyle.heading}
                                 key={conference.title}
@@ -50,7 +50,7 @@ export default function Index() {
                                 key={conference.logo_url}
                                 source={{ uri: conference.logo_url }}
                             />
-                        </>
+                        </Fragment>
                     ))}
                 </ScrollView>
             </Host>
