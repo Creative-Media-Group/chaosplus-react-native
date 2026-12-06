@@ -1,12 +1,13 @@
 import { FieldGroup, Host, Text } from "@expo/ui";
 import { Image } from "expo-image";
-import { Stack } from "expo-router";
+import { Stack, useTheme } from "expo-router";
 import * as Webbrowser from "expo-web-browser";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useStyles } from "../../styles/styles";
 
 export default function MediaInfoPage() {
   const insets = useSafeAreaInsets();
+  const theme = useTheme()
   const styles = useStyles();
   return (
     <>
@@ -27,7 +28,8 @@ export default function MediaInfoPage() {
           source={require("@/assets/images/icon.png")}
           style={{
             width: 100,
-            height: 100
+            height: 100,
+            aspectRatio: "1"
           }}
         />
       </Host>
