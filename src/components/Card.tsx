@@ -1,12 +1,12 @@
 import { Image } from "expo-image";
 import { Text, TouchableOpacity } from "react-native";
 
-interface CardProbs {
+interface CardProps {
     onPress?: () => void;
     img_src: string,
     text: string
 }
-export default function Card({ img_src, text, onPress }: CardProbs) {
+export default function Card({ img_src, text, onPress }: CardProps) {
     return (
         <TouchableOpacity
             style={{
@@ -17,7 +17,7 @@ export default function Card({ img_src, text, onPress }: CardProbs) {
             }}
             onPress={onPress}
         >
-            <Image source={img_src.toString()} />
+            <Image source={img_src} />
             <Text>{text}</Text>
         </TouchableOpacity>
     )
