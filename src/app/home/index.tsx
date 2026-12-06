@@ -42,12 +42,10 @@ export default function Index() {
                         <Fragment key={conference.acronym}>
                             <Text
                                 textStyle={mystyle.heading}
-                                key={conference.title}
                             >
                                 {conference.title}
                             </Text>
                             <Image
-                                key={conference.logo_url}
                                 source={{ uri: conference.logo_url }}
                             />
                         </Fragment>
