@@ -47,6 +47,7 @@ export default function Index() {
                                 {conference.title}
                             </Text>
                             <Image
+                                key={conference.logo_url}
                                 source={{ uri: conference.logo_url }}
                             />
                         </>
