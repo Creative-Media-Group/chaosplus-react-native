@@ -1,10 +1,8 @@
 import { Host, ScrollView, Text } from "@expo/ui";
-import { Platform } from "expo";
 import { Image } from "expo-image";
 import { Stack, useTheme } from "expo-router";
 import { fetch } from "expo/fetch";
 import { Fragment, useEffect, useState } from "react";
-import { PixelRatio } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useStyles } from '../../styles/styles';
 
@@ -31,7 +29,6 @@ export default function Index() {
         }
     }
     useEffect(() => { getConferences() }, []);
-    console.log(Platform.OS, PixelRatio.getFontScale())
 
     return (
         <>
