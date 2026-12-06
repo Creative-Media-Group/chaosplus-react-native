@@ -23,7 +23,7 @@ export default function MediaInfoPage() {
             </Text>
           </FieldGroup.Section>
         </FieldGroup>
-        <Image source={{uri: require("@/assets/images/icon.png")}} />
+        <Image source={require("@/assets/images/icon.png")} />
       </Host>
     </>
   )
