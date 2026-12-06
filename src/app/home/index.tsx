@@ -47,6 +47,11 @@ export default function Index() {
                             </Text>
                             <Image
                                 source={{ uri: conference.logo_url }}
+                                style={{
+                                    width: 250,
+                                    height: 130,
+                                    borderRadius: 20
+                                }}
                             />
                         </Fragment>
                     ))}
