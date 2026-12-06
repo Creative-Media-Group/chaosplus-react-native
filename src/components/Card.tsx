@@ -1,9 +1,9 @@
 import { Image } from "expo-image";
-import { ImageSourcePropType, Text, TouchableOpacity } from "react-native";
+import { Text, TouchableOpacity } from "react-native";
 
 interface CardProbs {
     onPress: () => void;
-    img_src: ImageSourcePropType,
+    img_src: string,
     text: string
 }
 export default function Card({ img_src, text }: CardProbs) {

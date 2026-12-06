@@ -7,14 +7,14 @@ export function useStyles() {
         heading: {
             fontSize: 20,
             margin: 5,
-            color: theme.colors.text
+            color: theme.colors.text?.toString()
         },
         link: {
             color: "blue",
             fontSize: 20,
         },
         infopagetext: {
-            color: theme.colors.text,
+            color: theme.colors.text?.toString(),
             fontSize: 15
         },
         homeview: {

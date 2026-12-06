@@ -1,5 +1,6 @@
 import { Host, ScrollView, Text } from "@expo/ui";
 import { Platform } from "expo";
+import { Image } from "expo-image";
 import { Stack, useTheme } from "expo-router";
 import { fetch } from "expo/fetch";
 import { useEffect, useState } from "react";
@@ -10,6 +11,8 @@ import { useStyles } from '../../styles/styles';
 interface ConferenceList {
     acronym: string
     title: string
+    images_url: string
+    logo_url: string
 }
 export default function Index() {
     const mystyle = useStyles();
@@ -36,8 +39,17 @@ export default function Index() {
             <Host style={{ flex: 1 }}>
                 <ScrollView>
                     {conferences.map((conference) => (
-                        <Text textStyle={mystyle.heading} key={conference.title}>{conference.title}</Text>
-                        //<Link href={"/videoview"} key={conference.acronym}>Hello</Link>
+                        <>
+                            <Text
+                                textStyle={mystyle.heading}
+                                key={conference.title}
+                            >
+                                {conference.title}
+                            </Text>
+                            <Image
+                                source={{ uri: conference.logo_url }}
+                            />
+                        </>
                     ))}
                 </ScrollView>
             </Host>
