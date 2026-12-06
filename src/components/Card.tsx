@@ -17,7 +17,14 @@ export default function Card({ img_src, text, onPress }: CardProps) {
             }}
             onPress={onPress}
         >
-            <Image source={img_src} />
+            <Image
+                source={img_src}
+                style={{
+                    width: 250,
+                    height: 130,
+                    borderRadius: 20
+                }}
+            />
             <Text>{text}</Text>
         </TouchableOpacity>
     )
