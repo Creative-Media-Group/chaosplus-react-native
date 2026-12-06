@@ -23,7 +23,13 @@ export default function MediaInfoPage() {
             </Text>
           </FieldGroup.Section>
         </FieldGroup>
-        <Image source={require("@/assets/images/icon.png")} />
+        <Image
+          source={require("@/assets/images/icon.png")}
+          style={{
+            width: 100,
+            height: 100
+          }}
+        />
       </Host>
     </>
   )
