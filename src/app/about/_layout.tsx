@@ -5,7 +5,7 @@ export default function AboutLayout() {
     const colorSheme = useColorScheme();
     return (
         <ThemeProvider value={colorSheme === "dark" ? DarkTheme : DefaultTheme}>
-            <Stack />
+            <Stack screenOptions={{ headerBlurEffect: "regular" }} />
         </ThemeProvider>
     )
 }
