@@ -33,6 +33,15 @@ export default function Index() {
     return (
         <>
             <Stack.Title large>Chaos +</Stack.Title>
+            <Stack.SearchBar
+                placeholder="Search..."
+                onChangeText={(event) => console.log(event.nativeEvent.text)}
+                headerIconColor={theme.colors.text}
+                textColor={theme.colors.text}
+                // tintColor={theme.colors.text}
+                // barTintColor={theme.colors.text}
+                // hintTextColor={theme.colors.text}
+            />
             <Host style={{ flex: 1 }}>
                 <ScrollView>
                     {conferences.map((conference) => (
